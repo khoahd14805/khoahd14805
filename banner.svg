@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#3b0a2a"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe4ec"/>
+      <stop offset="70%" stop-color="#f9a8d4"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <g id="petal">
+      <path d="M0,-9 C6,-9 9,-3 0,9 C-9,-3 -6,-9 0,-9 Z" fill="#f9a8d4"/>
+    </g>
+    <style>
+      .fall { animation: fall linear infinite; }
+      @keyframes fall {
+        0%   { transform: translate(0px, -40px) rotate(0deg); opacity: 0; }
+        10%  { opacity: .9; }
+        100% { transform: translate(-160px, 460px) rotate(360deg); opacity: 0; }
+      }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .glow { animation: glow 4s ease-in-out infinite; }
+      @keyframes glow { 50% { opacity: .55; } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="400" rx="18" fill="url(#bg)"/>
+
+  <!-- stars -->
+  <g fill="#ffffff" opacity=".6">
+    <circle cx="120" cy="60" r="1.4"/><circle cx="300" cy="35" r="1"/><circle cx="520" cy="80" r="1.2"/>
+    <circle cx="690" cy="30" r="1"/><circle cx="820" cy="110" r="1.3"/><circle cx="1180" cy="340" r="1"/>
+    <circle cx="60" cy="330" r="1.1"/><circle cx="420" cy="360" r="1"/><circle cx="760" cy="350" r="1.2"/>
+  </g>
+
+  <!-- moon + torii silhouette -->
+  <circle class="glow" cx="1040" cy="170" r="120" fill="url(#moon)" opacity=".85"/>
+  <g fill="#0b0b1a" transform="translate(960,190)">
+    <rect x="-10" y="-8" width="180" height="16" rx="6"/>
+    <rect x="0" y="22" width="160" height="10"/>
+    <rect x="22" y="8" width="16" height="150"/>
+    <rect x="122" y="8" width="16" height="150"/>
+  </g>
+  <text x="1040" y="380" text-anchor="middle" font-family="'Noto Sans JP','Yu Gothic','Meiryo',sans-serif" font-size="18" fill="#fbcfe8" opacity=".8" letter-spacing="6">バックエンド開発者</text>
+
+  <!-- text -->
+  <text x="90" y="125" font-family="'Fira Code','Consolas',monospace" font-size="20" fill="#94a3b8">// こんにちは 👋</text>
+  <text x="90" y="185" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="52" font-weight="700" fill="#ffffff">Huỳnh Đăng Khoa</text>
+  <text x="90" y="235" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" fill="#f9a8d4">Java Backend Developer · Spring Boot</text>
+
+  <g font-family="'Fira Code','Consolas',monospace" font-size="19">
+    <rect x="90" y="270" width="560" height="48" rx="10" fill="#0b1120" stroke="#334155"/>
+    <text x="110" y="301" fill="#38bdf8">$</text>
+    <text x="132" y="301" fill="#e2e8f0">./run --stack java,spring,sql</text>
+    <rect class="blink" x="440" y="284" width="11" height="22" fill="#f9a8d4"/>
+  </g>
+
+  <!-- falling sakura petals -->
+  <g>
+    <use href="#petal" class="fall" style="animation-duration:9s;animation-delay:0s" x="700" y="0"/>
+    <use href="#petal" class="fall" style="animation-duration:11s;animation-delay:2s" x="880" y="0"/>
+    <use href="#petal" class="fall" style="animation-duration:8s;animation-delay:4s" x="1100" y="0"/>
+    <use href="#petal" class="fall" style="animation-duration:12s;animation-delay:1s" x="1250" y="0"/>
+    <use href="#petal" class="fall" style="animation-duration:10s;animation-delay:6s" x="980" y="0"/>
+    <use href="#petal" class="fall" style="animation-duration:13s;animation-delay:3s" x="560" y="0"/>
+    <use href="#petal" class="fall" style="animation-duration:9.5s;animation-delay:5s" x="1180" y="0"/>
+  </g>
+</svg>
